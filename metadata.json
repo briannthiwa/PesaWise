@@ -1,0 +1,5 @@
+{
+  "name": "PesaWise AI Coach",
+  "description": "A mobile-first MVP prototype for an AI-powered financial coach designed for African youth. Features SMS parsing simulation, spending tracking, and AI-driven weekly reports.",
+  "requestFramePermissions": []
+}
